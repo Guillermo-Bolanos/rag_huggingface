@@ -1,0 +1,51 @@
+[
+    {
+        "fecha": "2026-12-01T18:05:31",
+        "pregunta": "que es rag",
+        "respuesta": "RAG (Retrieval-Augmented Generation) es una arquitectura de generación de texto que combina la recuperación de información con la generación de texto. Su propósito principal es mejorar las respuestas del modelo de lenguaje mediante consultas a documentos externos. Un sistema RAG puede utilizar diferentes fuentes de conocimiento como manuales, informes técnicos y otros recursos de referencia.",
+        "fuentes": [
+            {
+                "id": 10,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 1,
+                "similitud": 0.4039,
+                "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+            }
+        ]
+    },
+    {
+        "fecha": "2026-12-01T18:06:34",
+        "pregunta": "que puede hacer un sistema RAG",
+        "respuesta": "un sistema RAG puede recuperar información relevante de documentos externos, generar respuestas basadas en ese contexto, y asegurarse de que las respuestas sean consistentes con su fuente de información.",
+        "fuentes": [
+            {
+                "id": 10,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 1,
+                "similitud": 0.7257,
+                "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+            },
+            {
+                "id": 13,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 4,
+                "similitud": 0.5011,
+                "texto": "Generacion de respuestas\n\n\nUn sistema RAG recupera fragmentos relevantes y los proporciona como contexto a un\nmodelo generativo de lenguaje.\n\nEl modelo utiliza ese contexto para construir una respuesta relacionada con la pregunta.\n\nLas respuestas deben asociarse con sus fuentes. Cuando no exista informacion suficiente,\nel sistema debe reconocer esa limitacion."
+            }
+        ]
+    },
+    {
+        "fecha": "2026-12-01T18:07:08",
+        "pregunta": "que puede hacer un sistema RA",
+        "respuesta": "RAG (Retrieval-Augmented Generation) es una arquitectura que combina la recuperación de información con la generación de texto. Su propósito principal es mejorar las respuestas del modelo de lenguaje mediante consultas a documentos externos. Un sistema RAG puede acceder a manuales, informes técnicos y otros recursos de conocimiento para obtener información relevante antes de generar una respuesta. Esto permite que el modelo de lenguaje tenga una base sólida de datos antes de generar una respuesta precisa y útil.",
+        "fuentes": [
+            {
+                "id": 10,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 1,
+                "similitud": 0.3741,
+                "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+            }
+        ]
+    }
+]

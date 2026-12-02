@@ -1,0 +1,29 @@
+[
+    {
+        "fecha": "2026-12-01T17:15:12",
+        "pregunta": "exit",
+        "resultados": [
+            {
+                "id": 2,
+                "documento": "documento_base.pdf",
+                "pagina": 1,
+                "similitud": 0.251,
+                "texto": "ad con la asignatura.\n\n2. Redacción — Observado\n\nPredominan instrucciones imperativas que especifican herramienta, acción y resultado; algunos\npasos contienen formulaciones ambiguas.\n\nBaja — Corregir la puntuación del paso 7 (p. 6): \"elija “Fijar” es la referencia del ensamblaje\" une\ndos oraciones sin nexo. Separarlas y explicitar que la placa fija actúa como referencia.\n\n3. Ortografía — Observado\n\nLa terminología técnica y las unidades se mantienen consistentes; se detecta una errata puntual de"
+            },
+            {
+                "id": 7,
+                "documento": "documento_base.pdf",
+                "pagina": 2,
+                "similitud": 0.1669,
+                "texto": "Media — Unificar el nombre del archivo del soporte V2: el escenario exige archivos versionados (p.\n5), pero el paso 30 (p. 13) solicita \"Soporte_del_motor.stl\". Indicar el nombre exacto versionado\nutilizado y su ruta en la carpeta del proyecto.\n\nMedia — Hacer autosuficiente el paso 23 (pp. 11–12): para las operaciones \"helical\", \"pocket\" y\n\"outline\" solo remite a \"los valores de la Unidad II\". Incorporar parámetros concretos o una referencia\ninequívoca al paso y tabla necesarios para reproducir"
+            },
+            {
+                "id": 3,
+                "documento": "documento_base.pdf",
+                "pagina": 1,
+                "similitud": 0.1647,
+                "texto": "La terminología técnica y las unidades se mantienen consistentes; se detecta una errata puntual de\ncomposición.\n\nBaja — Eliminar el espacio antes del paréntesis en \"0.1 ( k/2)\" del paso 21 (p. 11) y normalizar la\nexpresión matemática como \"0.1 mm (k/2)\".\n\n4. Congruencia con el plan de estudio — Aprobado\n\nLas seis fases reproducen los contenidos de la Unidad  III y responden al indicador \"Valida\ndimensionalmente el prototipo. Verifica tolerancias de ajuste\". El reporte solicitado corresponde al"
+            }
+        ]
+    }
+]
